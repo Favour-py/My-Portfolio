@@ -1,395 +1,290 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Homepage</title>
+    <title>Favour Lucky | Frontend Developer</title>
+    <meta name="description" content="Favour Lucky — Frontend Developer building responsive web apps with React, JavaScript, Python and PostgreSQL.">
+    <meta property="og:title" content="Favour Lucky | Frontend Developer">
+    <meta property="og:description" content="Frontend Developer building responsive web apps with React, JavaScript, Python and PostgreSQL.">
+    <meta property="og:image" content="my photo.webp">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Favour Lucky | Frontend Developer">
+    <meta name="twitter:description" content="Frontend Developer building responsive web apps with React, JavaScript, Python and PostgreSQL.">
     <link rel="stylesheet" href="homepage.css">
     <link rel="icon" type="image/png" href="favicon_io/favicon-32x32.png">
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
 
     <header>
-        <section class="Hnav">
-            <img class="logo" src="my logo.jpg" alt="logo" width="40px" height="40px">
-            <nav>
-                <li class="home">Home</li>
-                <li class="about" >About</li>
-                <li class="service">Services</li>
-                <a class="projecct" href="projects page.html"><li>Projects</li></a>
-                <li class="reviews">Reviews</li>
-                <div class="con">
-                    <button class="contact">Contact US</button>
+        <nav class="navbar" id="navbar">
+            <a href="#hero" class="nav-logo">
+                <img src="my logo.jpg" alt="Favour Lucky" class="nav-logo-img">
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#hero" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-right">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark mode">
+                    <span class="theme-icon">☀️</span>
+                </button>
+                <button class="menu-btn" id="menuBtn" aria-label="Open navigation menu" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </nav>
+
+        <section class="hero" id="hero">
+            <div class="hero-text fade-up">
+                <div class="open-badge">
+                    <span class="badge-dot"></span> Open to work
                 </div>
-            </nav>
-            
-        </section>
-        <div class="hiddenn">
-            <img class="bar" src="bar222.png" alt="">
-            <img class="xicon" src="X icon22.png" alt="">
-        </div>
-        <section class="H-left-content">
-            <div class="welcome">
-                <p>Welcome To My Portfolio!</p>
+                <p class="hero-greeting">Hi, I'm</p>
+                <h1 class="hero-name">Favour Lucky</h1>
+                <h2 class="hero-title">
+                    <span id="typewriter"></span><span class="cursor">|</span>
+                </h2>
+                <p class="hero-desc">Software developer. I build intuitive, responsive web interfaces with React, Python, and PostgreSQL — turning ideas into clean, functional digital experiences.</p>
+                <div class="hero-btns">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="Favour Lucky-Asemota resume.pdf" download class="btn btn-outline">Download CV</a>
+                </div>
             </div>
-            <div class="hi">
-                <span class="im">Hi!, I'm</span>
-                <span class="favour">Favour Lucky,</span>
+            <div class="hero-image fade-in">
+                <div class="hero-img-ring">
+                    <img src="my photo.webp" alt="Favour Lucky — Frontend Developer">
+                </div>
             </div>
-            <div class="title">
-                <h1>A FullStack Developer|Python Programmer| <br>Freelancer</h1>
-            </div>
-            <div class="description">
-                <p>A skilled Web Developer and a Python Programmer passionate
-                    about crafting innovative digital solutions. I create intuitive and visualy
-                    appealing Websites for individuals and organisations.
-                </p>
-            </div>
-            <div class="buttons">
-                <a href="projects page.html"> <button class="button1">My Projects</button></a>
-                <a href="MY CV 2.pdf" download="CV">
-                    <button class="download">Download CV</button>
-                </a>
-            </div>
-        </section>
-        <section class="H-right-content">
-            <img src="my photo.webp" alt="image">
         </section>
     </header>
 
     <main>
-        <Section class="about-section">
-            <div class="a-left-content">
-                <div class="a-imgs-container">
-                    <img class="octagon1" src="octagon-removebg-preview.png" alt="image">
-                    <img class="octagon2" src="octagon-removebg-preview.png" alt="image">
-                    <img class="octagon3" src="octagon-removebg-preview.png" alt="image">
+        <!-- About Section -->
+        <section class="about-section" id="about">
+            <div class="section-label reveal">About Me</div>
+            <div class="about-grid">
+                <div class="about-img-wrap reveal">
+                    <img src="my photo.webp" alt="Favour Lucky">
                 </div>
-                <div class="a-image">
-                    <img src="my photo.webp" alt="image">
-                </div>
-            </div>
-            <div class="a-right-content">
-                <h1>About Me</h1>
-                <p>Welcome to my portfolio! I'm Favour Lucky, a passionate FullStack Developer
-                    and a Python Developer dedictaed to creating seamless, scalable and user-friendly
-                    digital solutions. With over 4 years of experience, I have a strong 
-                    foundation in Web Development and Python Programming. I deliver <b>high quality projects</b>
-                    to meet clients' needs and exceeed expectations. <br><br>
-                     My skills include, <b>Frontend Development with HTML, CSS, gsap, JAVASCRIPT, 
-                        React, Bootsrap.</b> I have worked on diverse projects including web platforms,
-                        landing pages, Backend logic, CSS Animations and many more. I always focus on user-centered.
-                         <br><br> I am deeply committed to my work, investing creativity, precision and
-                                professionalism into every project ensuring a unique and effiecient 
-                                user experience
-                </p>
-                <div class="a-right-down-content">
-                    <h1>Skills</h1>
-                    <div class="a-icons">
-                        <img class="webicon" src="web icon.png" alt="image">
-                        <img class="pyicon" src="3D Python Programming Language Logo.png" alt="image">
-                        <img class="jsicon" src="js icon.png" alt="image">
-                        <img class="seoicon" src="seo icon.png" alt="image">
+                <div class="about-content reveal">
+                    <h2>Who I Am</h2>
+                    <p>I'm a Frontend Developer focused on building responsive, user-friendly web applications with JavaScript and React.</p>
+                    <p>I work with HTML, CSS, JavaScript, React, REST APIs, and Git/GitHub to create modern web experiences that are both functional and visually engaging. I enjoy turning ideas and designs into responsive interfaces and solving problems through clean, practical code.</p>
+                    <p>I've built projects involving API integration, dynamic content, reusable React components, client-side routing, state management, and responsive layouts. I'm continuously improving my React and JavaScript skills by building real-world projects and exploring modern frontend development practices.</p>
+                    <p>I also have experience with Python and Django, which gives me a useful understanding of backend development and how frontend applications communicate with backend services.</p>
+                    <p>I'm currently open to <strong>Junior to mid Frontend Developer</strong>, <strong>React Developer</strong>, and <strong>Frontend Developer</strong> opportunities where I can contribute, grow, and work with a team to build useful products.</p>
+                    <div class="about-skills">
+                        <h3>Tech Stack</h3>
+                        <div class="skill-tags">
+                            <span class="tag-react">⚛️ React</span>
+                            <span class="tag-js">🟨 JavaScript</span>
+                            <span class="tag-py">🐍 Python</span>
+                            <span class="tag-django">🟩 Django</span>
+                            <span class="tag-db">🐘 PostgreSQL</span>
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>REST APIs</span>
+                            <span>Git/GitHub</span>
+                            <span>Vite</span>
+                        </div>
                     </div>
-                </div>
-            </div>
-            <div class="roam-container">
-                <div class="roam">
-                    <img class="roam1" src="My Works/IMG_8495.PNG" alt="">
-                    <img class="roam2" src="My Works/IMG_8497.PNG" alt="">
-                    <img class="roam3" src="My Works/IMG_8498.PNG" alt="">
-                    <img class="roam2" src="My Works/IMG_8497.PNG" alt="">
-                </div>
-                <div class="roamm">
-                    <img class="roamm1" src="My Works/IMG_8498.PNG" alt="">
-                    <img class="roamm2" src="My Works/IMG_8495.PNG" alt="">
-                    <img class="roamm3" src="My Works/IMG_8497.PNG" alt="">
-                    <img class="roamm2" src="My Works/IMG_8497.PNG" alt="">
-                </div>
-                <div class="roammm">
-                    <img class="roammm1" src="My Works/IMG_8497.PNG" alt="">
-                    <img class="roammm2" src="My Works/IMG_8495.PNG" alt="">
-                    <img class="roammm3" src="My Works/IMG_8498.PNG" alt="">
-                    <img class="roammm2" src="My Works/IMG_8495.PNG" alt="">
-                </div>
-                <div class="roammmm">
-                    <img class="roammmm1" src="My Works/IMG_8497.PNG" alt="">
-                    <img class="roammmm2" src="My Works/IMG_8495.PNG" alt="">
-                    <img class="roammmm3" src="My Works/IMG_8498.PNG" alt="">
-                    <img class="roammmm2" src="My Works/IMG_8495.PNG" alt="">
-                </div>
-            </div>
-        </Section>
-
-        <section class="services-section">
-            <div class="services-section-contents">
-                <div class="s-title">
-                    <h1>Services</h1>
-                    <p>Transforming ideas into intuitive digital experience</p>
-                </div>
-                <div class="s-grid-section">
-                    <div class="s-first-grid">
-                        <img src="web icon.webp" alt="image">
-                        <h2>Frontend Development</h2>
-                        <p>Building visually stunning and user-friendly interfaces that 
-                            brings your vision to life!
-                        </p>
-                    </div>
-                    <div class="s-second-grid">
-                        <img src="js icon.webp" alt="image">
-                        <h2>Backend Development</h2>
-                        <p>Powering your application with robust and scalable backend solutions.
-                            let's build a solid logic for your websites!
-                        </p>
-                    </div>
-                    <div class="s-third-grid">
-                        <img src="3D Python Programming Language Logo.webp" alt="image">
-                        <h2>Python Programming</h2>
-                        <p>Unlocking possibilities with Python! Let's harness its 
-                            simplicity to build an effiecient and effective solutionsfor your needs.
-                        </p>
-                    </div>
-                    <div class="s-fourth-grid">
-                        <img src="seo icon.webp" alt="image">
-                        <h2>SEO Optimization</h2>
-                        <p>Boosting your online visibility and driving organic traffic to your site
-                        </p>
-                    </div>
+                    <p class="currently-learning">📖 Currently exploring: TypeScript &amp; Next.js</p>
                 </div>
             </div>
         </section>
 
-        <section class="project-section">
-            <section class="project-section-contents">
-                <div class="p-top">
-                    <h1>My Projects</h1>
-                    <p>Discover the projects that showcased my passion for Web Development and Python Programmimg</p>
+        <!-- Services Section -->
+        <section class="services-section" id="services">
+            <div class="section-label reveal">Services</div>
+            <p class="section-sub reveal">Transforming ideas into intuitive digital experiences</p>
+            <div class="services-grid">
+                <div class="service-card reveal">
+                    <div class="service-icon">🎨</div>
+                    <h3>Landing Page Design</h3>
+                    <p>Clean, fast, conversion-focused landing pages tailored to your brand — built to make a strong first impression and turn visitors into customers.</p>
                 </div>
-                <div class="p-grids">
-                    <div class="p-grids-first-container">
-                        <div class="p-grids-first-container-contents">
-                            <img src="My Works/foodi website homepage.webp" alt="image">
-                            <div class="p-first-inside-flex">
-                                <p>FOODI Website Design</p>
-                                <button class="bb">See More</button>
-                            </div>
-                        </div>
-                    </div>
-
-                     <div class="p-grids-second-container">
-                        <div class="p-grids-second-container-contents">
-                            <img src="My Works/Screenshot profile.webp" alt="image">
-                            <div class="p-second-inside-flex">
-                                <p>Dashboard Website Design</p>
-                                <button class="bbb">See More</button>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="p-grids-third-container">
-                        <div class="p-grids-third-container-contents">
-                            <img src="My Works/screenshot homepage.webp" alt="image">
-                            <div class="p-third-inside-flex">
-                                <p>Travels & Tours Website Design</p>
-                                <button class="bbbb">See More</button>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="p-grids-fourth-container">
-                        <div class="p-grids-fourth-container-contents">
-                            <img src="My Works/qualo 1.webp" alt="image">
-                            <div class="p-fourth-inside-flex">
-                                <p>Custom Shopify Store Set up</p>
-                                <a class="bbbbb" href="projects page.html"><button>See More</button></a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="p-grids-fifth-container">
-                        <div class="p-grids-fifth-container-contents">
-                            <img src="My Works/nkiri web scrape 1.webp" alt="image">
-                            <div class="p-fifth-inside-flex">
-                                <p>Movie Website Scraping</p>
-                                <button class="bbbbbb">See More</button>
-                            </div>
-                        </div>
-                    </div>
+                <div class="service-card reveal">
+                    <div class="service-icon">🌐</div>
+                    <h3>Frontend Development</h3>
+                    <p>Building responsive, visually polished web interfaces with React and modern CSS — pixel-perfect and optimised for all screen sizes.</p>
                 </div>
-                <div class="p-sides-icon">
-                    <p>1</p>
-                    <p>2</p>
-                    <p>3</p>
-                    <p>4</p>
-                    <p>5</p>
+                <div class="service-card reveal">
+                    <div class="service-icon">⚙️</div>
+                    <h3>Backend Development</h3>
+                    <p>Developing reliable backend logic and REST APIs with Python and Django, connected to PostgreSQL databases for scalable data management.</p>
                 </div>
-
-                <div class="hidden-wrapper">
-                    <button class="hidden-button">Click Here to exit</button>
-                    <div class="hidden">
-                    <img class="rf" src="My Works/foodi website homepage.webp" alt="image" width="750px" height="300px">
-                    <img src="My Works/menu section.webp" alt="image" width="750px" height="300px">
-                    <img src="My Works/about us page.webp" alt="image" width="750px" height="300px">
-                    <img src="My Works/features2.webp" alt="image" width="750px" height="200px">
-                    <img src="My Works/newsletter section.webp" alt="image" width="750px" height="300px">
-                    <img src="My Works/foodi footer.webp" alt="image" width="750px" height="300px">
-                    </div>
+                <div class="service-card reveal">
+                    <div class="service-icon">🔗</div>
+                    <h3>API Integration</h3>
+                    <p>Connecting your frontend to third-party services and REST APIs — from authentication to live data feeds and AI-powered features.</p>
                 </div>
-
-                <div class="second-hidden-wrapper">
-                    <button class="hidden-button2">Click Here to exit</button>
-                    <div class="hidden-content2">
-                        <img class="second-hidden-first-img" src="My Works/Screenshot profile.webp" alt="img" width="750px" height="300px">
-                        <img class="second-hidden-second-img" src="My Works/Screenshot profile down.webp" alt="img" width="750px" height="300px">
-                    </div>
-                </div>
-
-                <div class="third-hidden-wrapper">
-                    <button class="hidden-button3">Click Here to exit</button>
-                    <div class="hidden-content3">
-                        <img src="My Works/screenshot homepage.webp" alt="img" width="750px" height="300px">
-                        <img src="My Works/screenshot section2.webp" alt="img" width="750px" height="300px">
-                        <img src="My Works/screenshot section3.webp" alt="img" width="750px" height="300px">
-                        <img src="My Works/screenshot setion4.webp" alt="img" width="750px" height="300px">
-                        <img src="My Works/screenshot footer.webp" alt="img" width="750px" height="300px">
-                    </div>
-                </div>
-
-            </section>
+            </div>
         </section>
 
-        <section class="review-section">
-            <section class="review-section-content">
-                <div class="r-top">
-                    <h1>Reviews</h1>
-                </div>
-                <div class="r-grids">
-                    <div class="r-first-grid">
-                        <div class="r-first-grid-content">
-                            <div class="r-first-image-wrap">
-                                <img src="avatar_m-removebg-preview.webp" alt="image">
-                                <div class="r-name">
-                                    <h3>Paul R.</h3>
-                                    <p>Graphics Designer</p>
-                                </div>
-                            </div>
-                            <p class="r-writeup1">He did an amazing job with my website. 
-                                Fast, professional, and great results
-                            </p>
-                        </div>
-                    </div>
-                    
-                    <div class="r-second-grid">
-                        <div class="r-second-grid-content">
-                            <div class="r-second-image-wrap">
-                                <img src="Professional business portrait of a East African….webp" alt="image">
-                                <div class="r-name2">
-                                    <h3>David M.</h3>
-                                    <p>Online Tutor</p>
-                                </div>
-                            </div>
-                            <p class="r-writeup2">I'm loving my new site. He was easy 
-                                to work with and delivered exactly what I wanted
-                            </p>
-                        </div>
-                    </div>
+        <!-- Projects Section -->
+        <section class="project-section" id="projects">
+            <div class="section-label reveal">My Projects</div>
+            <p class="section-sub reveal">A selection of things I've built</p>
+            <div class="projects-grid">
 
-                    <div class="r-third-grid">
-                        <div class="r-third-grid-content">
-                            <div class="r-third-image-wrap">
-                                <img src="avatar_f-removebg-preview.webp" alt="image">
-                                <div class="r-name3">
-                                    <h3>Mary J.</h3>
-                                    <p>Store Owner</p>
-                                </div>
-                            </div>
-                            <p class="r-writeup3">Best decision I made was hiring him to build my website.
-                                 It's sleek, modern, and works perfectly
-                            </p>
+                <div class="project-card reveal">
+                    <div class="project-img-wrap">
+                        <img src="screencapture-job-application-tracker-kappa-red-vercel-app-2026-11-28-14_26_34.png" alt="Job Application Tracker screenshot" loading="lazy">
+                        <div class="project-overlay">
+                            <a href="https://job-application-tracker-kappa-red.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-sm">View Live ↗</a>
                         </div>
                     </div>
-
-                    <div class="r-fourth-grid">
-                        <div class="r-fourth-grid-content">
-                            <div class="r-fourth-image-wrap">
-                                <img src="avatar_m-removebg-preview.webp" alt="image">
-                                <div class="r-name4">
-                                    <h3>Alex S.</h3>
-                                    <p>Shopify Store Owner</p>
-                                </div>
-                            </div>
-                            <p class="r-writeup4">Great job extracting the data I needed. 
-                                He also used the extracted data to build my Shopify Store Fast and efficient service
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="r-fifth-grid">
-                        <div class="r-fifth-grid-content">
-                            <div class="r-fifth-image-wrap">
-                                <img src="avatar_f-removebg-preview.webp" alt="image">
-                                <div class="r-name5">
-                                    <h3>Grace A.</h3>
-                                    <p>Data Analyst</p>
-                                </div>
-                            </div>
-                            <p class="r-writeup5">Impressed with the quality of data they scraped for me. Highly recommend
-                            </p>
+                    <div class="project-info">
+                        <h3>Job Application Tracker</h3>
+                        <p>A web app to help job seekers organise applications, monitor progress, manage records, and get AI assistance extracting job details from URLs.</p>
+                        <div class="project-tags">
+                            <span>React</span><span>Django</span><span>PostgreSQL</span><span>Gemini AI</span>
                         </div>
                     </div>
                 </div>
-            </section>
+
+                <div class="project-card reveal">
+                    <div class="project-img-wrap">
+                        <img src="Screenshot 2026-08-23 013450.jpg" alt="Blog Explorer screenshot" loading="lazy">
+                        <div class="project-overlay">
+                            <a href="https://blog-explorer-nine.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-sm">View Live ↗</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Blog Explorer</h3>
+                        <p>A responsive Blog Explorer app — fetches blog posts from an API with reusable components, client-side routing, dynamic post detail pages, and full loading/error handling.</p>
+                        <div class="project-tags">
+                            <span>React</span><span>Vite</span><span>React Router</span><span>REST API</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card reveal" style="display:none">
+                    <div class="project-img-wrap">
+                        <img src="My Works/screenshot homepage.webp" alt="Multi User Blogging Platform screenshot" loading="lazy">
+                        <div class="project-overlay">
+                            <a href="https://gilded-sundae-ob994a.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn btn-sm">View Live ↗</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Multi User Blogging Platform</h3>
+                        <p>Final year university project — a fullstack chatting and posting platform for small organisations like startups, schools, or families.</p>
+                        <div class="project-tags">
+                            <span>React</span><span>Django</span><span>PostgreSQL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card reveal">
+                    <div class="project-img-wrap">
+                        <img src="My Works/foodi website homepage.webp" alt="FOODI Website screenshot" loading="lazy">
+                        <div class="project-overlay">
+                            <button class="btn btn-sm" data-project="foodi">View Details</button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>FOODI Website Design</h3>
+                        <p>Full restaurant website with menu, ordering, and newsletter sections.</p>
+                        <div class="project-tags">
+                            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card reveal">
+                    <div class="project-img-wrap">
+                        <img src="My Works/Screenshot profile.webp" alt="Dashboard Website screenshot" loading="lazy">
+                        <div class="project-overlay">
+                            <button class="btn btn-sm" data-project="dashboard">View Details</button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Dashboard Website Design</h3>
+                        <p>Clean admin dashboard with profile and analytics views.</p>
+                        <div class="project-tags">
+                            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card reveal">
+                    <div class="project-img-wrap">
+                        <img src="My Works/qualo 1.webp" alt="Shopify Store screenshot" loading="lazy">
+                        <div class="project-overlay">
+                            <button class="btn btn-sm" data-project="shopify">View Details</button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Custom Shopify Store</h3>
+                        <p>Full Shopify store setup with custom theme and product pages.</p>
+                        <div class="project-tags">
+                            <span>Shopify</span><span>Liquid</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card reveal">
+                    <div class="project-img-wrap">
+                        <img src="My Works/nkiri web scrape 1.webp" alt="Movie Website Scraping screenshot" loading="lazy">
+                        <div class="project-overlay">
+                            <button class="btn btn-sm" data-project="scraper">View Details</button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Movie Website Scraping</h3>
+                        <p>Python scraper that extracts and structures movie data from a live site.</p>
+                        <div class="project-tags">
+                            <span>Python</span><span>BeautifulSoup</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
         </section>
     </main>
 
-    <footer>
-        <section class="footer-wrapper">
-            <section class="footer-content">
-                <h1 class="footer-head">Contact</h1>
-                <div class="footer-left">
-                    <img src="blue_m-removebg-preview.webp" alt="img">
-                    <div class="f-left-grid">
-                            <h1>Let's Create Something Amazing Together</h1>
-                            
-                        <div class="f-left-grid-contact">
-                            <div class="f-left-grid-contact-1">
-                                <img src="blue_m-removebg-preview.webp" alt="mail">
-                                <p>asemotafavour06@gmail.com</p>
-                            </div>
-                            <div class="f-left-grid-contact-2">
-                                <img src="linkedin_1532535.webp" alt="linkdIn">
-                                <a href="https://www.linkedin.com/in/favour-lucky-35a89b328?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app">Contact me via LinkedIn</a>
-                            </div>
-                            <div class="f-left-grid-contact-3">
-                                <img src="icons8-fiverr-50.webp" alt="fiverr">
-                                <a href="https://www.fiverr.com/s/99gAqbD">Hire me on Fiverr</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>        
-            </section>
-            <section class="footer-right-content">
-                <form class="formm" action="">
-                    <div class="f-name">
-                        <p>Name</p>
-                        <input name="name" type="text" placeholder="Enter your name" class="name">
-                    </div>
-                    <div class="f-email">
-                        <p>Email</p>
-                        <input name="message" type="email" placeholder="Enter your email" class="email">
-                    </div>
-                    <div class="f-message">
-                        <p>Message</p>
-                        <textarea name="message" class="message1" placeholder="Enter Message"></textarea>
-                    </div>
-                    <button type="submit" class="f-submit">Send Message</button>
+    <!-- Footer / Contact -->
+    <footer id="contact">
+        <div class="footer-inner">
+            <div class="footer-left reveal">
+                <h2>Let's Work Together</h2>
+                <p class="footer-tagline">Have a project in mind or an opportunity to share? I'd love to hear from you.</p>
+                <div class="contact-links">
+                    <a href="mailto:asemotafavour06@gmail.com" aria-label="Send email to Favour Lucky">
+                        <span>✉️</span> asemotafavour06@gmail.com
+                    </a>
+                    <a href="https://www.linkedin.com/in/favour-lucky-35a89b328" target="_blank" rel="noopener noreferrer" aria-label="Favour Lucky on LinkedIn">
+                        <span>💼</span> Connect on LinkedIn
+                    </a>
+                </div>
+            </div>
+            <div class="footer-right reveal">
+                <h2>Send a Message</h2>
+                <form class="contact-form" id="contactForm">
+                    <label for="contactName" class="sr-only">Your name</label>
+                    <input id="contactName" name="name" type="text" placeholder="Your name" required aria-label="Your name">
+                    <label for="contactEmail" class="sr-only">Your email</label>
+                    <input id="contactEmail" name="email" type="email" placeholder="Your email" required aria-label="Your email">
+                    <label for="contactMessage" class="sr-only">Your message</label>
+                    <textarea id="contactMessage" name="message" placeholder="Your message" rows="4" required aria-label="Your message"></textarea>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                    <p id="status" role="status" aria-live="polite"></p>
                 </form>
-                <p style="color: antiquewhite; font-size: 20px; margin-top: 30px; margin-left: 30px;" id="status"></p>
-            </section>
-        </section>
+            </div>
+        </div>
+        <p class="footer-copy">© 2025 Favour Lucky. All rights reserved.</p>
     </footer>
+
+    <!-- Back to top -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
 
     <script src="homepage.min.js" defer></script>
 </body>
